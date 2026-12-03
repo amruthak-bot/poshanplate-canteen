@@ -1,17 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Cache-Control" content="no-cache">
-<title>PoshanPlate Canteen</title><link rel="stylesheet" href="main.css?v=1"></head>
-<body><div id="root"></div><script src="main.js?v=1"></script>
+<title>PoshanPlate Canteen</title><link rel="stylesheet" href="main.css?v=2"></head>
+<body><div id="root"></div><script src="main.js?v=2"></script>
 <script>
 // Self-refresh safeguard: reload once per session if a stale main.js was served.
 (function () {
   window.addEventListener('load', function () {
     setTimeout(function () {
       try {
-        var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('canteen build 1') === 0;
-        if (!ok && !sessionStorage.getItem('ppc-reload1')) {
-          sessionStorage.setItem('ppc-reload1', '1');
+        var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('canteen build 2') === 0;
+        if (!ok && !sessionStorage.getItem('ppc-reload2')) {
+          sessionStorage.setItem('ppc-reload2', '1');
           location.reload();
         }
       } catch (e) { /* ignore */ }
